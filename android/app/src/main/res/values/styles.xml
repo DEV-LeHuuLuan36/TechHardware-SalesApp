@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launch theme: dark surface (slate-950) to match web palette. -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:statusBarColor">@color/app_launch_bg</item>
+        <item name="android:navigationBarColor">@color/app_launch_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+    <!-- Theme applied after Flutter takes over the window. -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/app_launch_bg</item>
+        <item name="android:statusBarColor">@color/app_launch_bg</item>
+        <item name="android:navigationBarColor">@color/app_launch_bg</item>
+    </style>
+</resources>
